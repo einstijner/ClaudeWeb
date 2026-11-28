@@ -49,7 +49,7 @@ After changing the skill, run `./scripts/build-zip.sh` and upload the new zip.
 | `references/dna/` | Design DNA: schema, generation guide, how Leeward applies it, saved DNA files |
 | `scripts/` | Measure colours from a screenshot and score a build against a DNA file (Node, needs `sharp`) |
 | `references/taste.md` | The feels, notes on each reference site, and the open questions for the owner |
-| `references/stack.md` | Default stack and project structure |
+| `references/stack.md` | Default stack, project structure, and which UI libraries to use for interactive parts (and which not) |
 | `references/ship-checklist.md` | Checks before anything is called finished |
 | `references/feedback-log.md` | Corrections from Leeward, newest first; these override everything else |
 

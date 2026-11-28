@@ -119,7 +119,9 @@ transition). Don't animate to decorate or to "feel premium".
 
 ## States
 
-Every interactive thing renders all its states, not just the happy one:
+Every interactive thing renders all its states, not just the happy one. Anything past native HTML
+(a calendar, a drawer, a searchable select) is built on a headless library (`stack.md` → Interactive
+parts), not from scratch:
 
 - **Forms:** untouched, focused, invalid (inline, specific message), submitting (button locked,
   "Sending…"), success (what happens next), failure (plain reason plus another way to reach the

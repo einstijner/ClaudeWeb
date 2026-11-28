@@ -59,6 +59,9 @@ Anything here means the section isn't finished. Sources: open-design's anti-AI-s
 - Tailwind class soup or an untouched UI-kit look; more than about 12 raw hex values outside `:root`.
 - Images without dimensions or `sizes`, unoptimised JPEGs, `<img>` where `next/image` fits.
 - Forms that fail silently or leave no other way to reach the business.
+- A hand-rolled menu, drawer, dialog or calendar that can't be used by keyboard, doesn't trap and
+  return focus, or doesn't close on Escape. Use native HTML or a headless library (`stack.md`).
+- A styled UI kit (daisyUI, HeroUI, Ant Design…) on a client site (`stack.md`).
 - Layout that only works at 1440px. Most guests book on their phone.
 
 ## Should fix
